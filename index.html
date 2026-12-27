@@ -117,13 +117,12 @@ h2{font-size:clamp(2.3rem,6vw,4.5rem);margin:0 0 20px}
   #fio-do-destino .destiny-reveal,#memoria .secret.open,#aliancas .secret.open{max-height:none;overflow:visible}
 }
 
-/* Galeria ampliada: fotos enviadas por Vinz, com foco em telas pequenas */
-#fotos .photos{align-items:start;}
-#fotos .photo{height:100%;}
-#fotos .photo img{width:100%;height:350px;object-fit:cover;}
-#fotos .photo figcaption{min-height:3.2em;display:flex;align-items:center;justify-content:center;line-height:1.35;}
-@media(max-width:700px){#fotos .photos{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}#fotos .photo img{height:auto;aspect-ratio:3/4;object-fit:cover;}#fotos .photo figcaption{font-size:1.05rem;padding:10px 7px;}}
-@media(max-width:380px){#fotos .photos{grid-template-columns:1fr;}#fotos .photo img{aspect-ratio:auto;max-height:none;object-fit:contain;}}
+/* Ajustes desta versão de teste: galeria responsiva e fotos sem cortes no celular */
+.photos{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}
+.photo img{width:100%;height:auto;max-height:520px;object-fit:contain;background:#160d20}
+.photo figcaption{min-height:3.2em}
+@media(max-width:850px){.photos{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+@media(max-width:520px){.photos{grid-template-columns:1fr;gap:16px}.photo img{max-height:none}.photo figcaption{font-size:1.15rem}}
 
 </style>
 </head>
@@ -291,12 +290,12 @@ h2{font-size:clamp(2.3rem,6vw,4.5rem);margin:0 0 20px}
 <figure class="photo"><img src="https://raw.githubusercontent.com/rodriguesvicenzzo0-ship-it/minha-thyna/main/thyna_foto_5.png" alt="Thyna e Vinz em uma selfie" loading="lazy"><figcaption>Mais uma lembrança</figcaption></figure>
 <figure class="photo"><img src="https://raw.githubusercontent.com/rodriguesvicenzzo0-ship-it/minha-thyna/main/thyna_foto_6.png" alt="Thyna e Vinz com filtro de corações" loading="lazy"><figcaption>Carinho em forma de foto</figcaption></figure>
 <figure class="photo"><img src="https://raw.githubusercontent.com/rodriguesvicenzzo0-ship-it/minha-thyna/main/thyna_foto_7.png" alt="Thyna e Vinz em uma selfie divertida" loading="lazy"><figcaption>Eu e você, minha linda</figcaption></figure>
-<figure class="photo"><img src="https://raw.githubusercontent.com/rodriguesvicenzzo0-ship-it/minha-thyna/main/thyna_foto_8.png" alt="Thyna e Vinz em mais uma lembrança" loading="lazy"><figcaption>Mais um pedacinho da nossa história</figcaption></figure>
-<figure class="photo"><img src="https://raw.githubusercontent.com/rodriguesvicenzzo0-ship-it/minha-thyna/main/thyna_foto_9.png" alt="Thyna e Vinz juntos" loading="lazy"><figcaption>Uma lembrança que merece ficar</figcaption></figure>
-<figure class="photo"><img src="./fotos/thyna_foto_10.jpg" alt="Thyna e Vinz com filtro divertido de nariz e orelhas" loading="lazy"><figcaption>Nosso lado mais engraçado KKKK</figcaption></figure>
+<figure class="photo"><img src="https://raw.githubusercontent.com/rodriguesvicenzzo0-ship-it/minha-thyna/main/thyna_foto_8.png" alt="Mais uma lembrança de Thyna e Vinz" loading="lazy"><figcaption>Mais um pedacinho da nossa história</figcaption></figure>
+<figure class="photo"><img src="https://raw.githubusercontent.com/rodriguesvicenzzo0-ship-it/minha-thyna/main/thyna_foto_9.png" alt="Mais uma fotografia de Thyna e Vinz" loading="lazy"><figcaption>Uma lembrança para guardar</figcaption></figure>
+<figure class="photo"><img src="./fotos/thyna_foto_10.jpg" alt="Thyna e Vinz com filtro divertido de porquinhos" loading="lazy"><figcaption>Nosso lado mais engraçado KKKK</figcaption></figure>
 <figure class="photo"><img src="./fotos/thyna_foto_11.jpg" alt="Thyna e Vinz fazendo caretas" loading="lazy"><figcaption>Dois sorrisos e muita bagunça</figcaption></figure>
-<figure class="photo"><img src="./fotos/thyna_foto_12.jpg" alt="Thyna e Vinz com filtro divertido" loading="lazy"><figcaption>As nossas palhaçadas de sempre</figcaption></figure>
-<figure class="photo"><img src="./fotos/thyna_foto_13.jpg" alt="Thyna e Vinz com filtro de bigode e corações" loading="lazy"><figcaption>Eu escolheria rir com você mil vezes</figcaption></figure>
+<figure class="photo"><img src="./fotos/thyna_foto_12.jpg" alt="Thyna e Vinz com filtro de rostos engraçados" loading="lazy"><figcaption>As nossas palhaçadas de sempre</figcaption></figure>
+<figure class="photo"><img src="./fotos/thyna_foto_13.jpg" alt="Thyna e Vinz com filtro de bigodes e óculos" loading="lazy"><figcaption>Eu escolheria rir com você mil vezes</figcaption></figure>
 </div></div></section>
 
 <section id="paeqe"><div class="container center"><div class="eyebrow">quatro letras e cinco promessas</div><div class="paeq">P.A.E.Q.E.</div><p class="sub">Um símbolo que talvez pareça pequeno para quem olha de fora, mas que carrega uma parte enorme da nossa história.</p>
